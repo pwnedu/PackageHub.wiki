@@ -5,13 +5,12 @@
 <br>
 <br>
 
-<a href="https://github.com/pwnedu/PackageHub">Code</a> 
-
-<a href="https://github.com/pwnedu/PackageHub/blob/main/CHANGELOG.md">Changelog</a>
-
-<a href="https://github.com/pwnedu/PackageHub/wiki">Documentation</a>
-
-<a href="https://github.com/pwnedu/PackageHub/blob/main/LICENSE.md">License</a>
+<ul>
+  <li><a href="https://github.com/pwnedu/PackageHub">Code</a></li>
+  <li><a href="https://github.com/pwnedu/PackageHub/blob/main/CHANGELOG.md">Changelog</a></li>
+  <li><a href="https://github.com/pwnedu/PackageHub/wiki">Documentation</a></li>
+  <li><a href="https://github.com/pwnedu/PackageHub/blob/main/LICENSE.md">License</a></li>
+</ul>
 
 <br>
 <br>
