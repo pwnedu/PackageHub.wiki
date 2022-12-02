@@ -1,4 +1,4 @@
-<h1>Welcome to the PackageHub wiki!</h1>
+<h1>Welcome to the Pwnedu Package Hub wiki!</h1>
 
 <h2>A package manager for Kiltec's custom Unity Tools.</h2>
 
