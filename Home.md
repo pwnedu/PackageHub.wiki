@@ -8,7 +8,6 @@
 Packages:
 
 <br>
-<br>
 
 <ul>
   <li><a href="https://github.com/pwnedu/ProjectSetup">Project Setup</a></li>
@@ -23,7 +22,6 @@ Packages:
 
 Information:
 
-<br>
 <br>
 
 <ul>
