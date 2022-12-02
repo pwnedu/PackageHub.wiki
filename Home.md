@@ -12,3 +12,6 @@
 <a href="https://github.com/pwnedu/PackageHub/wiki">Documentation</a>
 
 <a href="https://github.com/pwnedu/PackageHub/blob/main/LICENSE.md">License</a>
+
+<br>
+<br>
