@@ -5,6 +5,22 @@
 <br>
 <br>
 
+Available Tools:
+
+<br>
+<br>
+
+<ul>
+  <li>Project Setup (Folders and Templates)</li>
+  <li>Custom Attributes (Inspector)</li>
+  <li>Custom Unity (Console, Hierarchy, Project View)</li>
+  <li>My Notes</li>
+  <li>Script Editor</li>
+</ul>
+
+<br>
+<br>
+
 <ul>
   <li><a href="https://github.com/pwnedu/PackageHub">Code</a></li>
   <li><a href="https://github.com/pwnedu/PackageHub/blob/main/CHANGELOG.md">Changelog</a></li>
